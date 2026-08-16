@@ -1,0 +1,43 @@
+body {
+    background-color: #161212;
+    margin: 20px;
+}
+
+p {
+    font-size: 16px;
+    color: #ffffff;
+}
+
+h1, h2 {
+    color: #ffffff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+li {
+    color: #ffffff;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+ol.cursos, ol.cursos li {
+    list-style-type: upper-roman !important;
+}
+ol.cursos li:hover {
+    background-color: #d43b3b;
+}   
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Configura as margens esquerda e direita da página em 10% */
+body {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+/* Estilo para a imagem ser exibida alinhada com o texto */
+img {
+  display: inline-block;
+}
